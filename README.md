@@ -19,10 +19,11 @@ Estudio indie de **Guadalajara, México**. Hago videojuegos, apps y sistemas par
 |---|---|
 | [![Ciudad de Guadalajara](ciudad.jpg)](https://github.com/Magno666/ciudad-de-guadalajara) | [![Kingdom](kingdom.jpg)](https://github.com/Magno666/kingdom-juego) |
 | **[Ciudad de Guadalajara](https://github.com/Magno666/ciudad-de-guadalajara)**<br>Mundo abierto 3D de la zona metropolitana a escala real. Godot, Python, OpenStreetMap.<br>🎮 [Jugar](https://ciudad.produccioneschafas.com) | **[Kingdom](https://github.com/Magno666/kingdom-juego)**<br>Estrategia y supervivencia en pixel art. Godot.<br>🎮 [Jugar](https://kingdom.produccioneschafas.com) |
-| [![Sistema para barbería](barberia.jpg)](https://github.com/Magno666/sistema-barberia) | |
-| **[Sistema para barbería](https://github.com/Magno666/sistema-barberia)**<br>Agenda en línea, caja e inventario que detecta fugas. Flask, SQLite. | **[AutoScroll YT](https://github.com/Magno666/autoscroll-shorts)**<br>App de Android que pasa solos los videos cortos. Java. |
+| [![PixelDoomgeon](pixeldoomgeon.jpg)](https://github.com/Magno666/dungeon-fp-engine) | [![Sistema para barbería](barberia.jpg)](https://github.com/Magno666/sistema-barberia) |
+| **[PixelDoomgeon](https://github.com/Magno666/dungeon-fp-engine)**<br>Sprouted Pixel Dungeon en primera persona. Java, OpenGL ES, TeaVM. Fork GPLv3 del juego de [dachhack](https://github.com/dachhack/SproutedPixelDungeon), sobre Pixel Dungeon de Watabou.<br>🎮 [Jugar](https://pixeldoomgeon.jaliscomundial.com/juego/) | **[Sistema para barbería](https://github.com/Magno666/sistema-barberia)**<br>Agenda en línea, caja e inventario que detecta fugas. Flask, SQLite. |
 
-**Más:** [Coto Vedado](https://magno666.github.io/coto-vedado/), terror cooperativo en el navegador
+**Más:** [AutoScroll YT](https://github.com/Magno666/autoscroll-shorts), app de Android que pasa solos los videos cortos ·
+[Coto Vedado](https://magno666.github.io/coto-vedado/), terror cooperativo en el navegador
 
 ## ¿Necesitas algo así?
 
