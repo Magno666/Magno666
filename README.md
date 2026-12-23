@@ -1,6 +1,8 @@
 # Producciones Chafas
 
-Hago videojuegos, apps y sistemas desde **Guadalajara, México**.
+### «Para todo problema hay una solución.»
+
+Estudio indie de **Guadalajara, México**. Hago videojuegos, apps y sistemas para negocios.
 
 🌐 **[produccioneschafas.com](https://produccioneschafas.com)** · ✉️ **[produccioneschafas@gmail.com](mailto:produccioneschafas@gmail.com)**
 
