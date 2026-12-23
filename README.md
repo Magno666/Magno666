@@ -1,6 +1,6 @@
 # Producciones Chafas
 
-### «Para todo problema hay una solución.»
+### «Unificar al mundo requiere levantar caminos, no muros.»
 
 Estudio indie de **Guadalajara, México**. Hago videojuegos, apps y sistemas para negocios.
 
