@@ -4,7 +4,14 @@ Hago videojuegos, apps y sistemas desde **Guadalajara, México**.
 
 🌐 **[produccioneschafas.com](https://produccioneschafas.com)** · ✉️ **[produccioneschafas@gmail.com](mailto:produccioneschafas@gmail.com)**
 
-## Proyectos
+## Trabajo profesional
+
+| | |
+|---|---|
+| [![Búho Fiscal](buhofiscal.jpg)](https://buhofiscal.com) | [![Búho View](buhoview.jpg)](https://buhoview.buhofiscal.com) |
+| **[Búho Fiscal](https://buhofiscal.com)**<br>Sistemas fiscales y de cumplimiento para empresas: descarga masiva de CFDI del SAT, expedientes de obra, nómina y calculadoras.<br>🦉 [Abrir](https://buhofiscal.com) · código privado | **[Búho View](https://buhoview.buhofiscal.com)**<br>Asistencia remota desde el navegador para capacitar. WebRTC, Node.js, Python.<br>🦉 [Abrir](https://buhoview.buhofiscal.com) |
+
+## Juegos y otros proyectos
 
 | | |
 |---|---|
