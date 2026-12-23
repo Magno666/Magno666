@@ -1,6 +1,6 @@
 # Producciones Chafas
 
-### «Unificar al mundo requiere levantar caminos, no muros.»
+### Soluciones a medida: levantar caminos, no muros.
 
 Estudio indie de **Guadalajara, México**. Hago videojuegos, apps y sistemas para negocios.
 
